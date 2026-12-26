@@ -3,7 +3,7 @@ soni = 0
 while True:
     gap = input("Gap yozing: ")
 
-    if gap == "Chiqish":
+    if gap == "chiqish":
         break
 
     with open("kundalik.txt", "a", encoding="utf-8") as kundalik:

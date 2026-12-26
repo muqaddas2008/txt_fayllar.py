@@ -1,6 +1,5 @@
-Darsdan keldim/nDarsdan keldim/nOvqatlandim/nDarsimni qildim/nUxladim/nChiqish/nUyga keldimOvqatlandimDarsimni qildimUxladimUyga keldim
-darsimni qildim
-xharchadim
-dars qildim
-uxladim
-charchadim
+Darsga bordim
+darsdan keldim
+Ovqatkandim
+Darsimni qildim
+Uxaladim
